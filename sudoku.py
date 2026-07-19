@@ -1,10 +1,3 @@
-"""
-NAME: AISHA ARINA JAHIN
-UCID: JAHINAA
-DATE: 12/14/25
-
-"""
-
 import random
 
 # =======================
